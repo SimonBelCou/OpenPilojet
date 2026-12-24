@@ -2,5 +2,5 @@
 # Versions exactes, dépendance indirecte comprise (Playwright 1.65.3 ne requiert que greenlet) ; contrôlées en CI par
 # « pip-audit -r requirements-dev.txt --strict ».
 # Installer : pip install -r requirements-dev.txt   puis   python3 -m playwright install chromium firefox webkit
-playwright==1.65.3
+playwright==1.66.0
 greenlet==3.5.6
